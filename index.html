@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pekita's Eventos · Salón multieventos en Liniers</title>
+<meta name="description" content="Salón multieventos en Liniers: cumpleaños infantiles, talleres y fiestas temáticas. Lisandro de la Torre 476, CABA.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--r1:#F4A7B9;--r2:#F9C89B;--r3:#FBE7A1;--r4:#B8E3C9;--r5:#AFD3F2;--r6:#CDB8F0;--ink:#5A4752;--bg:#FFF9F6;--deep:#C76A86}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Mulish,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1080px,92%);margin:auto}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-family:Comfortaa;font-weight:700;font-size:26px;color:var(--deep);display:flex;align-items:center;gap:8px}
+.logo svg{width:40px}
+nav ul{display:flex;gap:6px;list-style:none;background:#fff;border-radius:40px;padding:6px;box-shadow:0 6px 20px rgba(199,106,134,.12)}
+nav ul a{display:block;padding:8px 18px;border-radius:30px;font-weight:600;font-size:14px}
+nav ul a:hover{background:var(--r1);color:#fff}
+/* HERO arcoíris centrado */
+.hero{text-align:center;padding:30px 0 80px}
+.rainbow{width:min(440px,86%);margin:0 auto 14px;display:block}
+h1{font-family:Comfortaa;font-weight:700;font-size:clamp(40px,6.4vw,78px);line-height:1.05;color:var(--deep)}
+h1 small{display:block;font-family:Mulish;font-weight:800;font-size:15px;letter-spacing:.4em;color:var(--ink);margin-bottom:10px}
+.magic{display:inline-block;margin-top:16px;font-family:Comfortaa;font-size:20px;background:linear-gradient(90deg,var(--r1),var(--r2),var(--r3),var(--r4),var(--r5),var(--r6));padding:8px 22px;border-radius:40px;color:var(--ink)}
+.hero p{max-width:540px;margin:22px auto 0;font-size:18px}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:var(--deep);color:#fff;padding:15px 30px;border-radius:40px;font-weight:800;box-shadow:0 10px 24px rgba(199,106,134,.35);transition:.2s}
+.btn:hover{transform:translateY(-3px)}
+section{padding:90px 0}
+h2{font-family:Comfortaa;font-weight:700;font-size:clamp(30px,4.4vw,48px);text-align:center;color:var(--deep);line-height:1.15}
+.sub{text-align:center;max-width:520px;margin:12px auto 46px}
+/* pills de colores */
+.cands{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cand{border-radius:999px;padding:22px 28px;display:flex;align-items:center;gap:16px;font-weight:800;font-size:18px}
+.cand i{font-size:32px;background:#fff;border-radius:50%;width:56px;height:56px;display:grid;place-items:center;flex:none}
+.cand span{display:block;font-weight:400;font-size:14px}
+.cand:nth-child(1){background:var(--r1)}.cand:nth-child(2){background:var(--r2)}.cand:nth-child(3){background:var(--r3)}.cand:nth-child(4){background:var(--r4)}.cand:nth-child(5){background:var(--r5)}.cand:nth-child(6){background:var(--r6)}
+/* timeline */
+.tl{position:relative;max-width:720px;margin:0 auto;padding-left:0}
+.tl:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:6px;margin-left:-3px;border-radius:6px;background:linear-gradient(var(--r1),var(--r2),var(--r3),var(--r4),var(--r5),var(--r6))}
+.st{display:grid;grid-template-columns:1fr 60px 1fr;align-items:center;margin-bottom:30px}
+.st .dot{width:44px;height:44px;border-radius:50%;background:#fff;border:5px solid var(--r1);justify-self:center;display:grid;place-items:center;font-size:18px;z-index:1}
+.st:nth-child(2) .dot{border-color:var(--r2)}.st:nth-child(3) .dot{border-color:var(--r3)}.st:nth-child(4) .dot{border-color:var(--r4)}.st:nth-child(5) .dot{border-color:var(--r5)}
+.st .box{background:#fff;border-radius:22px;padding:20px 24px;box-shadow:0 8px 24px rgba(90,71,82,.08)}
+.st .box b{font-family:Comfortaa;font-size:20px;color:var(--deep)}
+.st:nth-child(odd) .box{grid-column:1}.st:nth-child(odd) .dot{grid-column:2;grid-row:1}
+.st:nth-child(even) .box{grid-column:3}.st:nth-child(even) .dot{grid-column:2;grid-row:1}
+/* talleres banda */
+.band{background:var(--r6);border-radius:40px;padding:50px;display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center}
+.band i{font-size:70px;color:#fff}
+.band h3{font-family:Comfortaa;font-size:28px}
+.band .btn{margin:0;background:#fff;color:var(--ink)}
+/* info */
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.info div{background:#fff;border-radius:26px;padding:30px;text-align:center;border:2px dashed var(--r1)}
+.info i{font-size:34px;color:var(--deep)}
+.info b{display:block;font-family:Comfortaa;font-size:19px;margin:8px 0 4px}
+.info a{text-decoration:underline;text-decoration-color:var(--r1);text-decoration-thickness:3px}
+footer{text-align:center;padding:36px;font-size:14px}
+.fab{position:fixed;right:20px;bottom:20px;z-index:30;width:62px;height:62px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;font-size:32px;border:4px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+@media(max-width:860px){.cands{grid-template-columns:1fr 1fr}.band{grid-template-columns:1fr;text-align:center;padding:36px}.info{grid-template-columns:1fr}
+ .tl:before{left:22px}.st{grid-template-columns:44px 1fr;gap:16px}.st .dot{grid-column:1!important;grid-row:1}.st .box{grid-column:2!important;grid-row:1}}
+@media(max-width:600px){nav ul{display:none}.cands{grid-template-columns:1fr}section{padding:70px 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="#" class="logo"><svg viewBox="0 0 60 34" fill="none" stroke-linecap="round" stroke-width="5"><path d="M5 32a25 25 0 0 1 50 0" stroke="#F4A7B9"/><path d="M12 32a18 18 0 0 1 36 0" stroke="#FBE7A1"/><path d="M19 32a11 11 0 0 1 22 0" stroke="#AFD3F2"/></svg>Pekita's</a>
+<ul><li><a href="#fiestas">Fiestas</a></li><li><a href="#cumple">Tu cumple</a></li><li><a href="#visita">Visitanos</a></li></ul></div></nav>
+
+<header class="hero wrap">
+ <svg class="rainbow" viewBox="0 0 440 230" fill="none" stroke-linecap="round" stroke-width="22" aria-hidden="true">
+  <path d="M20 222a200 200 0 0 1 400 0" stroke="#F4A7B9"/><path d="M48 222a172 172 0 0 1 344 0" stroke="#F9C89B"/><path d="M76 222a144 144 0 0 1 288 0" stroke="#FBE7A1"/><path d="M104 222a116 116 0 0 1 232 0" stroke="#B8E3C9"/><path d="M132 222a88 88 0 0 1 176 0" stroke="#AFD3F2"/><path d="M160 222a60 60 0 0 1 120 0" stroke="#CDB8F0"/>
+ </svg>
+ <h1><small>SALÓN MULTIEVENTOS · LINIERS</small>Pekita's Eventos</h1>
+ <span class="magic">✨ Acá es donde ocurre la magia ✨</span>
+ <p>Cumpleaños infantiles con pelotero, metegol, juegos, talleres y temáticas para que cada fiesta sea única.</p>
+ <a class="btn" href="https://wa.me/5491121680838?text=Hola%20Pekita's!%20Quiero%20consultar%20por%20un%20cumple" target="_blank"><i class="ph ph-whatsapp-logo"></i> Consultá tu fecha</a>
+</header>
+
+<section id="fiestas" class="wrap">
+ <h2>Todo lo que tenemos</h2><p class="sub">Un salón lleno de color para jugar, crear y festejar.</p>
+ <div class="cands">
+  <div class="cand"><i class="ph ph-circles-four"></i><div>Pelotero<span>para los más chiquitos</span></div></div>
+  <div class="cand"><i class="ph ph-soccer-ball"></i><div>Metegol y juegos<span>para competir y reír</span></div></div>
+  <div class="cand"><i class="ph ph-paint-brush"></i><div>Talleres<span>arte, manualidades y más</span></div></div>
+  <div class="cand"><i class="ph ph-ghost"></i><div>Temáticas<span>Halloween, gamer y más</span></div></div>
+  <div class="cand"><i class="ph ph-cake"></i><div>Mesa dulce<span>la más linda del cumple</span></div></div>
+  <div class="cand"><i class="ph ph-users-three"></i><div>Multieventos<span>familiares y sociales</span></div></div>
+ </div>
+</section>
+
+<section id="cumple" style="background:#fff">
+ <div class="wrap"><h2>Así se vive un cumple en Pekita's</h2><p class="sub">De la llegada al feliz cumpleaños, nosotros nos ocupamos de todo.</p>
+ <div class="tl">
+  <div class="st"><div class="box"><b>Llegada</b><p>Recibimos a los invitados y arranca la diversión.</p></div><span class="dot">1</span></div>
+  <div class="st"><div class="box"><b>¡A jugar!</b><p>Pelotero, metegol y juegos con animación.</p></div><span class="dot">2</span></div>
+  <div class="st"><div class="box"><b>Taller o temática</b><p>Una actividad especial según la edad y los gustos.</p></div><span class="dot">3</span></div>
+  <div class="st"><div class="box"><b>Merienda</b><p>Comida rica para chicos y grandes.</p></div><span class="dot">4</span></div>
+  <div class="st"><div class="box"><b>Feliz cumple</b><p>Torta, velitas y fotos para el recuerdo.</p></div><span class="dot">5</span></div>
+ </div></div>
+</section>
+
+<section class="wrap"><div class="band"><i class="ph-fill ph-palette"></i><div><h3>Talleres creativos</h3><p>Sumá un taller de arte o manualidades al cumple y que cada invitado se lleve su creación.</p></div><a class="btn" href="https://wa.me/5491121680838?text=Hola!%20Quiero%20info%20de%20los%20talleres" target="_blank">Quiero info</a></div></section>
+
+<section id="visita" class="wrap" style="padding-top:0">
+ <h2>Vení a conocernos</h2><p class="sub">Coordiná tu visita y conocé el salón.</p>
+ <div class="info">
+  <div><i class="ph ph-map-pin"></i><b>Dirección</b><a href="https://maps.google.com/?q=Lisandro+de+la+Torre+476,+CABA" target="_blank">Lisandro de la Torre 476, Liniers</a></div>
+  <div><i class="ph ph-whatsapp-logo"></i><b>Contacto</b><a href="https://wa.me/5491121680838" target="_blank">11 2168-0838</a><br>Horarios: consultá por WhatsApp</div>
+  <div><i class="ph ph-heart"></i><b>4,5 en Google</b>+110 familias nos recomiendan</div>
+ </div>
+</section>
+<footer>© Pekita's Eventos · Liniers, CABA · <a href="https://www.instagram.com/pekitaseventos/" target="_blank">@pekitaseventos</a></footer>
+<a class="fab" href="https://wa.me/5491121680838?text=Hola%20Pekita's!" target="_blank" aria-label="WhatsApp"><i class="ph-fill ph-whatsapp-logo"></i></a>
+</body>
+</html>
